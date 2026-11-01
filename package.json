@@ -41,7 +41,7 @@
     "postcss": "^8.5.32",
     "puppeteer": "^25.16.0",
     "typescript": "~6.0.3",
-    "vue-tsc": "^3.3.11"
+    "vue-tsc": "^3.3.14"
   },
   "engines": {
     "node": ">=24.15"
