@@ -39,7 +39,7 @@
     "oxfmt": "^0.75.0",
     "oxlint": "^1.90.0",
     "postcss": "^8.5.32",
-    "puppeteer": "^25.9.0",
+    "puppeteer": "^25.16.0",
     "typescript": "~6.0.3",
     "vue-tsc": "^3.3.11"
   },
