@@ -18,7 +18,7 @@
     "fix:format": "oxfmt --write"
   },
   "dependencies": {
-    "@openpanel/web": "^1.4.3",
+    "@openpanel/web": "^1.4.4",
     "@quasar/extras": "^2.1.0",
     "@vue/devtools-api": "^8.2.1",
     "pinia": "^4.1.0",
