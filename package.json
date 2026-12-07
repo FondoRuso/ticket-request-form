@@ -31,7 +31,7 @@
     "@govnotech/conventions": "^0.1.1",
     "@quasar/app-vite": "^3.10.4",
     "@types/node": "^24.19.2",
-    "autoprefixer": "^10.6.2",
+    "autoprefixer": "^10.7.1",
     "esbuild": "^0.28.2",
     "eslint": "^10.14.0",
     "jiti": "^2.7.0",
