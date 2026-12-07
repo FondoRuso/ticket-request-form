@@ -37,7 +37,7 @@
     "jiti": "^2.7.0",
     "npm-run-all2": "^9.1.0",
     "oxfmt": "^0.77.0",
-    "oxlint": "^1.92.0",
+    "oxlint": "^1.96.0",
     "postcss": "^8.5.34",
     "puppeteer": "^25.16.0",
     "typescript": "~6.0.3",
